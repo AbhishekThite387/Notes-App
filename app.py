@@ -123,10 +123,19 @@ def create_app():
             return jsonify(error="note not found"), 404
         return "", 204
 
+    @app.get("/about")
+    def about():
+        return (
+            "<!doctype html><title>About</title>"
+            "<h1>About this app</h1>"
+            "<p>A practice app for the Workora DevOps tasks.</p>"
+        )
+
     return app
 
 
 app = create_app()
+
 
 if __name__ == "__main__":
     port = int(os.environ.get("PORT", "8000"))
