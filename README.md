@@ -1,3 +1,5 @@
+# Notes App - Main Branch Update
+
 # Notes app: Workora DevOps starter
 
 A small Python web app for Workora DevOps Tasks 1 to 6. It keeps short notes and counts visits.
