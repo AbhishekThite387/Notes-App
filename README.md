@@ -1,4 +1,3 @@
-# Notes App - Feature Homepage Update
 
 # Notes app: Workora DevOps starter
 
