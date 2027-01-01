@@ -1,3 +1,4 @@
+![CI](https://github.com/AbhishekThite387/Notes-App/actions/workflows/ci.yml/badge.svg)
 
 # Notes app: Workora DevOps starter
 
